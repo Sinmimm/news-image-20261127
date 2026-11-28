@@ -1,15 +1,15 @@
-# Friday 27 November 2026: 50 stories, 11 regions, 24 fields
+# Friday 27 November 2026 in one image: 50 stories, 11 regions, 24 fields
 
-**Submit title:** "Friday 27 November 2026: 50 stories, 11 regions, 24 fields — a Gulf blockade runner stopped, China stocks jump, and Luxon one seat short of a majority"
+**Submit title:** "Friday 27 November 2026 in one image: 50 stories, 11 regions, 24 fields — blockade runner stopped, Chinese stocks surge, Luxon a seat short"
 
 ## What this is
 
 A front-page newspaper image summing up the world's news of Friday 27 November
-2026: **50 stories** (4 heroes + 11 illustrated panels + 35 numbered briefs),
-**11 regions**, **24 fields**, a UTC timeline, a day-in-numbers strip, a world map
-with numbered pins, a DATE CHECK box, and a HOW SURE trust legend. Every story
-happened or was first reported on 27 November 2026 and is sourced in
-[STORIES.md](STORIES.md).
+2026: **50 stories** (4 heroes with a "why it matters" line + 11 illustrated
+panels + 35 numbered briefs), **11 regions**, **24 fields**, a UTC timeline, a
+day-in-numbers strip, a world map with numbered pins and leader lines, a DATE
+CHECK box, and a HOW SURE trust legend. Every story happened or was first
+reported on 27 November 2026 and is sourced in [STORIES.md](STORIES.md).
 
 ## How it is built
 

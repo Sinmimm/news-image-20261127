@@ -21,6 +21,7 @@ not verified.
 
 ### 1. US says it stopped a blockade runner in the Gulf — MIDDLE EAST · War & security · OFFICIAL
 Deck: CENTCOM announced Friday: its strike disabled the Pacific Archer; the crew is safe.
+Why it matters: the blockade, enforced ship by ship.
 Source: US Central Command via AP (announced Fri 27 Nov; the strike itself was
 Thu 26 Nov). https://www.military.com/us-military-says-it-disabled-another-ship-that-tried-to-breach-naval-blockade-on-iranian-ports
 Notes: Palau-flagged bulk carrier (not a tanker); 6th ship disabled since the
@@ -28,6 +29,7 @@ blockade resumed in summer; 158 ships redirected.
 
 ### 2. Beijing's vow lifts Chinese stocks to a two-year high — EAST ASIA · Markets · OFFICIAL
 Deck: The CSI 300 climbed 4.2% and Shanghai 3.7% as the State Council promised more support.
+Why it matters: state money is now behind the rally.
 Source: Reuters, "China stocks surge most in two years as Beijing vows stronger
 market support", 27 Nov 2026. Precise closes: Shanghai +3.73% to 3,606.49;
 CSI 300 +4.17% to 4,063.06; CSI Semiconductor +17.59%.
@@ -35,12 +37,14 @@ https://dukecountry.fm/2026/11/27/china-stocks-yuan-rally-after-beijing-vows-str
 
 ### 3. Luxon's coalition misses a majority by a single seat — OCEANIA · Elections · OFFICIAL
 Deck: Governing parties took 65 seats of 130; seven Opportunity MPs hold the balance.
+Why it matters: seven newcomers now pick the government.
 Source: Reuters / AP via Electoral Commission, 27 Nov 2026.
 https://dailyfoxnews.com/news/43761/new-zealand-s-ruling-coalition-falls-just-short-of-majority-in-final-election
 Notes: coalition 65/130, 66 needed; special votes 484,865.
 
 ### 4. Russia sends 155 drones at Ukraine's rail and power grid — E. EUROPE · War & security · OFFICIAL
 Deck: Ukraine's air force says 110 were shot down; attacks hit 27 sites in nine regions.
+Why it matters: the grid is the target, night after night.
 Source: Ukrainian Air Force, 27 Nov 2026, 08:06 UTC. https://en.h.ua/topic/air-attacks
 Notes: 83 of the 155 were jet-powered Shaheds; 51 of those downed. Casualty
 figures were still unconfirmed on 27 Nov and are NOT used.
