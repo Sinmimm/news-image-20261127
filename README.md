@@ -1,7 +1,6 @@
 # Friday 27 November 2026: 50 stories, 11 regions, 24 fields
 
-**Submit title:** "Friday 27 November 2026: 50 stories, 11 regions, 24 fields — US disables
-Iran blockade runner, Chinese shares soar, New Zealand's coalition falls a seat short"
+**Submit title:** "Friday 27 November 2026: 50 stories, 11 regions, 24 fields — a Gulf blockade runner stopped, China stocks jump, and Luxon one seat short of a majority"
 
 ## What this is
 

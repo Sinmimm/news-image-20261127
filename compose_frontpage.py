@@ -93,69 +93,69 @@ def fit_lines(draw, text, fnt, max_w, max_lines):
 # ---------------------------------------------------------------- stories
 # n, kind(hero/grid/brief), headline, deck, region, field, trust, source, badge
 STORIES = [
-    (1, "hero", "US says it disabled a blockade runner",
-     "A strike hit the stern of the Pacific Archer out of Bandar Abbas; its crew is unharmed.",
+    (1, "hero", "US says it stopped a blockade runner in the Gulf",
+     "CENTCOM announced Friday: its strike disabled the Pacific Archer; the crew is safe.",
      "MIDDLE EAST", "War & security", "OFFICIAL", "US Central Command · AP", "SHIP DISABLED"),
-    (2, "hero", "Beijing's pledge sends Chinese shares soaring",
-     "CSI 300 jumps 4.2% and Shanghai 3.7% as the State Council backs state investors.",
+    (2, "hero", "Beijing's vow lifts Chinese stocks to a two-year high",
+     "The CSI 300 climbed 4.2% and Shanghai 3.7% as the State Council promised more support.",
      "EAST ASIA", "Markets", "OFFICIAL", "State Council via Xinhua · Reuters", "CSI 300 +4.2%"),
-    (3, "hero", "Final count leaves Luxon one seat short",
-     "National, ACT and NZ First hold 65 of 130 seats; the Opportunity Party's 7 MPs decide.",
+    (3, "hero", "Luxon's coalition misses a majority by a single seat",
+     "Governing parties took 65 seats of 130; seven Opportunity MPs hold the balance.",
      "OCEANIA", "Elections", "OFFICIAL", "Electoral Commission · RNZ · BBC", "65 OF 130"),
-    (4, "hero", "Russian drones hit rail and power",
-     "110 of 155 drones downed; strikes at 27 sites across 9 regions.",
+    (4, "hero", "Russia sends 155 drones at Ukraine's rail and power grid",
+     "Ukraine's air force says 110 were shot down; attacks hit 27 sites in nine regions.",
      "E. EUROPE", "War & security", "OFFICIAL", "Ukrainian Air Force · Ukrinform", "155 DRONES"),
-    (5, "grid", "Strike on Gaza MSF clinic kills 2 staff",
-     "MSF calls it a direct hit; Israel says the two were Hamas fighters.",
-     "MIDDLE EAST", "War & security", "REPORTED", "MSF · Israeli military · BBC", "MSF CLINIC HIT"),
-    (6, "grid", "Germany's parliament backs a €556bn budget",
-     "Passed 317–260; new borrowing of €210.4bn, second only to 2021.",
+    (5, "grid", "Israeli strike hits MSF clinic in Gaza, killing two staff",
+     "MSF says the clinic was hit directly; Israel says the two dead were Hamas fighters.",
+     "MIDDLE EAST", "War & security", "REPORTED", "MSF · Israeli military · BBC", "CLINIC STRUCK"),
+    (6, "grid", "Bundestag approves a €556bn budget for 2027",
+     "MPs voted 317–260; the plan borrows €210.4bn, behind only 2021.",
      "EUROPE", "Budget", "OFFICIAL", "Bundestag · Reuters · DW", "317–260"),
-    (7, "grid", "Wall St caps its best week in 19 months",
-     "S&P 500 rises 1.6% in a half-day Black Friday session as AI stocks rebound.",
+    (7, "grid", "New York stocks close out their strongest week in 19 months",
+     "The S&P 500 gained 1.6% in a short Black Friday session as AI shares bounced back.",
      "N. AMERICA", "Markets", "REPORTED", "AP · Barron's", "S&P +1.60%"),
-    (8, "grid", "France slips into recession as GDP falls again",
-     "INSEE revises Q3 growth down to –0.2%; exports fall 1.6%.",
+    (8, "grid", "France is officially in recession after GDP shrinks again",
+     "The statistics office cut third-quarter growth to –0.2%; exports dropped 1.6%.",
      "EUROPE", "Economy", "OFFICIAL", "INSEE · Reuters", "Q3 –0.2%"),
-    (9, "grid", "Starvation-cult pastor convicted in Kenya",
-     "Paul Mackenzie is guilty of manslaughter in 123 deaths.",
+    (9, "grid", "Kenya convicts Shakahola cult leader over 123 deaths",
+     "A Mombasa court found Paul Mackenzie guilty on 123 manslaughter counts.",
      "AFRICA", "Justice", "OFFICIAL", "Mombasa court · BBC · Al Jazeera", "GUILTY"),
-    (10, "grid", "India's cabinet backs a 50% bigger parliament",
-     "Lok Sabha seats would rise by half, with a 33% quota for women.",
+    (10, "grid", "New Delhi approves a parliament half as big again",
+     "Lok Sabha seats would grow by half, and a third of them are reserved for women.",
      "SOUTH ASIA", "Politics", "REPORTED", "The Hindu · Reuters", "+50% SEATS"),
-    (11, "grid", "Malinin skates to a world-record 114.81",
-     "His short programme breaks Nathan Chen's 113.97 mark at the NHK Trophy.",
+    (11, "grid", "Malinin sets a short-programme world record, 114.81",
+     "The American topped Nathan Chen's old 113.97 at the NHK Trophy.",
      "EAST ASIA", "Sport", "OFFICIAL", "ISU · AP", "114.81"),
-    (12, "grid", "Mexico protests a US tip line on cartels",
-     "Sheinbaum: lies mean coordination, not subordination.",
+    (12, "grid", "Mexico lodges a formal protest over a US cartel tip line",
+     "Sheinbaum: the relationship should be coordination, not subordination.",
      "LATIN AMERICA", "Diplomacy", "ON RECORD", "Mexican presidency · AP", "FORMAL PROTEST"),
-    (13, "grid", "Canada's top court upholds most of Bill 21",
-     "Quebec's religious-symbol ban for some public staff stands.",
+    (13, "grid", "Quebec's secularism law mostly survives top-court test",
+     "The Supreme Court left most of the religious-symbols ban for public staff in place.",
      "N. AMERICA", "Rights", "OFFICIAL", "Supreme Court of Canada · CBC", "UPHELD"),
-    (14, "grid", "Tokyo inflation hits 2.9%; Nikkei jumps 2.11%",
-     "Core CPI at a 16-month high keeps a December BOJ hike in view.",
+    (14, "grid", "Tokyo prices rise 2.9% as the Nikkei climbs 2.11%",
+     "Core inflation hit a 16-month high, keeping a December Bank of Japan rise in view.",
      "EAST ASIA", "Economy", "OFFICIAL", "Reuters · Yonhap", "NIKKEI +2.11%"),
-    (15, "grid", "UN warns hunger will deepen in 16 hotspots",
-     "Famine is plausible in parts of Sudan and South Sudan, FAO and WFP say.",
+    (15, "grid", "Hunger is set to worsen in 16 hotspots, the UN warns",
+     "The FAO and WFP say famine could reach Sudan and South Sudan.",
      "WORLD", "Hunger", "OFFICIAL", "FAO · WFP · UN News", "16 HOTSPOTS"),
 ]
 
 # briefs: n, headline, source
 BRIEFS = [
-    (16, "Students pick chemist Saičić for president", "AP"),
-    (17, "RSF raids kill 14, rights group says", "SHRO"),
-    (18, "Seoul returns six North Koreans adrift", "Reuters"),
-    (19, "Kyiv offers Black Sea ceasefire", "Al Jazeera"),
-    (20, "Cyber incident shuts UK benefits sites", "GOV.UK"),
-    (21, "Kuwait summons Iran envoy over deadly strike", "AFP"),
+    (16, "Serbia's students name a chemistry professor for president", "AP"),
+    (17, "Rights group counts 14 dead in RSF raids in Darfur", "SHRO"),
+    (18, "Seoul sends home six North Koreans from a drifting boat", "Reuters"),
+    (19, "Ukraine floats a Black Sea ceasefire", "Al Jazeera"),
+    (20, "UK benefits websites go offline after a cyber incident", "GOV.UK"),
+    (21, "Kuwait calls in Iran's envoy after the deadly strike", "AFP"),
     (22, "NATO jets scrambled as drone alerts sound", "ERR"),
     (23, "Zelensky: Putin 'can't be a friend'", "BBC"),
-    (24, "Spain's campaign ends before Sunday's vote", "Europe Says"),
+    (24, "Spain wraps up campaigning before Sunday's vote", "Europe Says"),
     (25, "Adobe expects $12.9bn online on Black Friday", "Adobe"),
     (26, "Brent settles at $95.44, up 3.1% on the week", "WSJ"),
     (27, "Márquez to retire after eighth title", "MotoGP.com"),
     (28, "North Melbourne win AFLW three-peat, 44–18", "AFL"),
-    (29, "Antonelli fastest in Qatar GP practice", "Formula1.com"),
+    (29, "Antonelli tops the times in Qatar practice", "Formula1.com"),
     (30, "Gold and silver bounce off 15-month lows", "WSJ"),
     (31, "European shares join the global rally", "Squawk"),
     (32, "Anthropic jumps 11%, above $83 IPO price", "Barron's"),
@@ -167,12 +167,12 @@ BRIEFS = [
     (38, "El Niño floods kill 34 in Ecuador", "SNGR"),
     (39, "Measles deaths hit historic low, WHO says", "WHO"),
     (40, "WHO updates Ebola guidance as DRC passes 12,000 cases", "WHO"),
-    (41, "UN rights chief urges Costa Rica to admit Albanese", "CNN"),
+    (41, "Rights chief asks Costa Rica to let Albanese in", "CNN"),
     (42, "Virginia declares emergency after storm", "Gov. of Virginia"),
     (43, "Fourth cyclone may brew in Bay of Bengal", "IMD"),
     (44, "Kilauea pauses; next lava due 4–14 Dec", "USGS"),
     (45, "Magnitude 4.0 quake rattles the Aegean", "EMSC"),
-    (46, "Uganda to pull troops out of Lubero", "UPDF"),
+    (46, "Uganda to withdraw its troops from Lubero", "UPDF"),
     (47, "Hunter trains back to normal", "Transport for NSW"),
     (48, "Chad takes over Central African bloc chair", "QNC News"),
     (49, "Magnitude 5.1 quake off Solomon Islands", "USGS"),
@@ -272,11 +272,13 @@ def ill_ship(d, box):
         cx = x + 24 + i * 34
         d.rectangle([cx, y + h * 0.30, cx + 30, y + h * 0.50], fill=c)
     d.rectangle([x + w - 46, y + h * 0.28, x + w - 16, y + h * 0.50], fill=(240, 240, 235))
-    # plane
-    px, py = x + w - 78, y + 8
-    d.polygon([(px, py + 4), (px + 26, py), (px + 30, py + 3), (px + 12, py + 7),
-               (px + 4, py + 8)], fill=(40, 40, 50))
-    d.line([(px - 14, py + 12), (px + 8, py + 6)], fill=(255, 255, 255), width=2)
+    # plane (drawn larger so it reads as a jet, not a speck)
+    px, py = x + w - 96, y + 6
+    d.polygon([(px, py + 6), (px + 40, py), (px + 46, py + 5), (px + 18, py + 11),
+               (px + 6, py + 12)], fill=(40, 40, 50))
+    d.polygon([(px + 14, py + 8), (px + 26, py + 8), (px + 22, py + 14),
+               (px + 16, py + 14)], fill=(60, 60, 70))
+    d.line([(px - 20, py + 16), (px + 10, py + 9)], fill=(255, 255, 255), width=2)
 
 
 def ill_chart(d, box):
@@ -388,10 +390,12 @@ def ill_eiffel(d, box):
     x, y, w, h = box
     _sky(d, box, (190, 210, 235), (240, 240, 235))
     cx = x + w * 0.42
-    # tower
+    # tower: two legs, centre spine and cross-bars so it reads as a tower, not "A"
     d.line([(cx - 26, y + h - 4), (cx, y + 6)], fill=(90, 90, 100), width=3)
     d.line([(cx + 26, y + h - 4), (cx, y + 6)], fill=(90, 90, 100), width=3)
+    d.line([(cx, y + 6), (cx, y + h - 40)], fill=(90, 90, 100), width=2)
     d.line([(cx - 18, y + h - 22), (cx + 18, y + h - 22)], fill=(90, 90, 100), width=3)
+    d.line([(cx - 13, y + h - 31), (cx + 13, y + h - 31)], fill=(90, 90, 100), width=2)
     d.line([(cx - 10, y + h - 40), (cx + 10, y + h - 40)], fill=(90, 90, 100), width=2)
     # falling chart
     pts = [(x + w * 0.62, y + 10), (x + w * 0.72, y + 18), (x + w * 0.82, y + 16),
@@ -474,9 +478,14 @@ def ill_canada(d, box):
               fill=(120, 110, 90))
     d.rectangle([x + 16, y + 34, x + w // 2 - 14, y + h - 4], fill=(180, 170, 145))
     d.rectangle([x + w // 2 + 14, y + 34, x + w - 16, y + h - 4], fill=(180, 170, 145))
-    # scales
-    d.line([(x + w - 52, y + h - 26), (x + w - 52, y + h - 10)], fill=(60, 60, 60), width=2)
-    d.line([(x + w - 64, y + h - 24), (x + w - 40, y + h - 24)], fill=(60, 60, 60), width=2)
+    # scales (drawn larger, with pans, so they read as scales)
+    bx = x + w - 56
+    d.line([(bx, y + h - 36), (bx, y + h - 8)], fill=(60, 60, 60), width=3)
+    d.line([(bx - 18, y + h - 32), (bx + 18, y + h - 32)], fill=(60, 60, 60), width=3)
+    d.polygon([(bx - 18, y + h - 32), (bx - 12, y + h - 22), (bx - 24, y + h - 22)],
+              fill=(90, 90, 90))
+    d.polygon([(bx + 18, y + h - 32), (bx + 12, y + h - 22), (bx + 24, y + h - 22)],
+              fill=(90, 90, 90))
 
 
 def ill_tokyo(d, box):
@@ -566,6 +575,14 @@ CONTINENTS = {
 LAND = (198, 205, 170)
 
 
+# display offsets (px) for crowded pins: the circle is drawn at the offset
+# position with a hairline back to its true location, so no two pins touch.
+PIN_DISPLAY_OFFSET = {
+    2: (-16, 12), 3: (-22, -6), 6: (10, -14), 7: (-18, 6), 11: (0, -18),
+    13: (14, -16), 14: (14, 12),
+}
+
+
 def draw_map(d, x, y, w, h):
     d.rectangle([x, y, x + w, y + h], fill=(232, 238, 244))
     def px(lon, lat):
@@ -576,18 +593,23 @@ def draw_map(d, x, y, w, h):
     # pins 1-15
     for n, (lon, lat) in PINS.items():
         px_, py_ = px(lon, lat)
+        dx, dy = PIN_DISPLAY_OFFSET.get(n, (0, 0))
+        cx, cy = px_ + dx, py_ + dy
+        if (dx, dy) != (0, 0):
+            d.line([(px_, py_), (cx, cy)], fill=(120, 120, 120), width=1)
+            d.ellipse([px_ - 2, py_ - 2, px_ + 2, py_ + 2], fill=(120, 120, 120))
         r = 7
-        d.ellipse([px_ - r, py_ - r, px_ + r, py_ + r], fill=RED,
+        d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=RED,
                   outline=(255, 255, 255), width=1)
         t = str(n)
         tw = d.textlength(t, font=F_SANS_B(8))
-        d.text((px_ - tw / 2, py_ - 5), t, font=F_SANS_B(8), fill=(255, 255, 255))
+        d.text((cx - tw / 2, cy - 5), t, font=F_SANS_B(8), fill=(255, 255, 255))
 
 # ---------------------------------------------------------------- layout
 
 def draw_top_strip(d):
     d.rectangle([0, 0, W, 18], fill=NAVY)
-    d.text((8, 4), "THE DAY'S NEWS, WORLDWIDE", font=F_SANS_B(10), fill=GOLD)
+    d.text((8, 4), "ONE DAY, THE WHOLE WORLD", font=F_SANS_B(10), fill=GOLD)
     right = "50 STORIES · 11 REGIONS · 24 FIELDS · EVERY ONE FROM FRIDAY 27 NOVEMBER 2026"
     tw = d.textlength(right, font=F_SANS_B(10))
     d.text((W - 8 - tw, 4), right, font=F_SANS_B(10), fill=(255, 255, 255))
@@ -598,8 +620,8 @@ def draw_masthead(d):
     f = F_SERIF_B(48)
     tw = d.textlength(t, font=f)
     d.text(((W - tw) / 2, 20), t, font=f, fill=INK)
-    sub = ("US says it disabled an Iran blockade runner · Chinese shares soar · "
-           "New Zealand's coalition falls a seat short")
+    sub = ("Gulf blockade runner stopped · China stocks jump on Beijing's vow · "
+           "Luxon one seat short")
     f2 = F_SERIF_I(17)
     tw2 = d.textlength(sub, font=f2)
     d.text(((W - tw2) / 2, 68), sub, font=f2, fill=RED)
@@ -749,13 +771,13 @@ def draw_footer(d):
     segs = [
         ("HOW SURE: ", F_SANS_B(8), INK),
         ("OFFICIAL", F_SANS_B(8), TRUST_COLORS["OFFICIAL"]),
-        (" an authority's own word or count · ", F_SANS(8), INK),
+        (" = the authority's own words or figures · ", F_SANS(8), INK),
         ("REPORTED", F_SANS_B(8), TRUST_COLORS["REPORTED"]),
-        (" carried by named outlets · ", F_SANS(8), INK),
+        (" = carried by named outlets · ", F_SANS(8), INK),
         ("ON RECORD", F_SANS_B(8), TRUST_COLORS["ON RECORD"]),
-        (" a named person said it · ", F_SANS(8), INK),
+        (" = quoted from a named person · ", F_SANS(8), INK),
         ("CLAIM", F_SANS_B(8), TRUST_COLORS["CLAIM"]),
-        (" one side's word, unverified", F_SANS(8), INK),
+        (" = one side's word, not verified", F_SANS(8), INK),
     ]
     for txt, f, col in segs:
         d.text((x, y0), txt, font=f, fill=col)

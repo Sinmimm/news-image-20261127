@@ -13,130 +13,128 @@ Justice 2 · Rights 2 · Courts 2 · Sport 2 · Motorsport 2 · Elections 2 · B
 Tech 2 · Cyber 1 · Defence 2 · Hunger 1 · Disasters 4 · Energy 1 · Commodities 1 ·
 Retail 1 · Health 2 · Weather 2 · Science 1 · Transport 1).
 
-**Trust labels:** OFFICIAL = an authority's own word or count · REPORTED = carried
-by named outlets · ON RECORD = a named person said it · CLAIM = one side's word,
-unverified.
+**Trust labels:** OFFICIAL = the authority's own words or figures · REPORTED = carried
+by named outlets · ON RECORD = quoted from a named person · CLAIM = one side's word,
+not verified.
 
 ## Heroes (1–4)
 
-### 1. US says it disabled a blockade runner — MIDDLE EAST · War & security · OFFICIAL
-Deck: A strike hit the stern of the Pacific Archer out of Bandar Abbas; its crew
-is unharmed.
+### 1. US says it stopped a blockade runner in the Gulf — MIDDLE EAST · War & security · OFFICIAL
+Deck: CENTCOM announced Friday: its strike disabled the Pacific Archer; the crew is safe.
 Source: US Central Command via AP (announced Fri 27 Nov; the strike itself was
 Thu 26 Nov). https://www.military.com/us-military-says-it-disabled-another-ship-that-tried-to-breach-naval-blockade-on-iranian-ports
 Notes: Palau-flagged bulk carrier (not a tanker); 6th ship disabled since the
 blockade resumed in summer; 158 ships redirected.
 
-### 2. Beijing's pledge sends Chinese shares soaring — EAST ASIA · Markets · OFFICIAL
-Deck: CSI 300 jumps 4.2% and Shanghai 3.7% as the State Council backs state investors.
+### 2. Beijing's vow lifts Chinese stocks to a two-year high — EAST ASIA · Markets · OFFICIAL
+Deck: The CSI 300 climbed 4.2% and Shanghai 3.7% as the State Council promised more support.
 Source: Reuters, "China stocks surge most in two years as Beijing vows stronger
 market support", 27 Nov 2026. Precise closes: Shanghai +3.73% to 3,606.49;
 CSI 300 +4.17% to 4,063.06; CSI Semiconductor +17.59%.
 https://dukecountry.fm/2026/11/27/china-stocks-yuan-rally-after-beijing-vows-stronger-market-support/
 
-### 3. Final count leaves Luxon one seat short — OCEANIA · Elections · OFFICIAL
-Deck: National, ACT and NZ First hold 65 of 130 seats; the Opportunity Party's
-7 MPs decide.
+### 3. Luxon's coalition misses a majority by a single seat — OCEANIA · Elections · OFFICIAL
+Deck: Governing parties took 65 seats of 130; seven Opportunity MPs hold the balance.
 Source: Reuters / AP via Electoral Commission, 27 Nov 2026.
 https://dailyfoxnews.com/news/43761/new-zealand-s-ruling-coalition-falls-just-short-of-majority-in-final-election
 Notes: coalition 65/130, 66 needed; special votes 484,865.
 
-### 4. Russian drones hit rail and power — E. EUROPE · War & security · OFFICIAL
-Deck: 110 of 155 drones downed; strikes at 27 sites across 9 regions.
+### 4. Russia sends 155 drones at Ukraine's rail and power grid — E. EUROPE · War & security · OFFICIAL
+Deck: Ukraine's air force says 110 were shot down; attacks hit 27 sites in nine regions.
 Source: Ukrainian Air Force, 27 Nov 2026, 08:06 UTC. https://en.h.ua/topic/air-attacks
 Notes: 83 of the 155 were jet-powered Shaheds; 51 of those downed. Casualty
 figures were still unconfirmed on 27 Nov and are NOT used.
 
 ## Grid (5–15)
 
-### 5. Strike on Gaza MSF clinic kills 2 staff — MIDDLE EAST · War & security · REPORTED
-Deck: MSF calls it a direct hit; Israel says the two were Hamas fighters.
+### 5. Israeli strike hits MSF clinic in Gaza, killing two staff — MIDDLE EAST · War & security · REPORTED
+Deck: MSF says the clinic was hit directly; Israel says the two dead were Hamas fighters.
 Source: MSF statement, 27 Nov 2026.
 https://www.msf.org/msf-condemns-israeli-drone-strike-killed-two-staff-working-gaza-city
 Notes: attribution is disputed (MSF vs IDF) — labelled REPORTED, not OFFICIAL.
 
-### 6. Germany's parliament backs a €556bn budget — EUROPE · Budget · OFFICIAL
-Deck: Passed 317–260; new borrowing of €210.4bn, second only to 2021.
+### 6. Bundestag approves a €556bn budget for 2027 — EUROPE · Budget · OFFICIAL
+Deck: MPs voted 317–260; the plan borrows €210.4bn, behind only 2021.
 Source: Reuters, 27 Nov 2026.
 https://www.globalbankingandfinance.com/german-lower-house-parliament-passes-2027-budget/
 Notes: vote count per Reuters (317–260); two secondary sources wrote 316–260.
 
-### 7. Wall St caps its best week in 19 months — N. AMERICA · Markets · REPORTED
-Deck: S&P 500 rises 1.6% in a half-day Black Friday session as AI stocks rebound.
+### 7. New York stocks close out their strongest week in 19 months — N. AMERICA · Markets · REPORTED
+Deck: The S&P 500 gained 1.6% in a short Black Friday session as AI shares bounced back.
 Source: AP, 27 Nov 2026.
 https://www.fool.com/coverage/stock-market-today/2026/11/27/stock-market-today-nov-27-s-and-p-500-posts-best-week-in-19-months-as-ai-stocks-rebound/
 Notes: S&P 500 +1.60% to 7,297.49; Nasdaq +2.31%; weekly S&P +5.6%.
 
-### 8. France slips into recession as GDP falls again — EUROPE · Economy · OFFICIAL
-Deck: INSEE revises Q3 growth down to –0.2%; exports fall 1.6%.
+### 8. France is officially in recession after GDP shrinks again — EUROPE · Economy · OFFICIAL
+Deck: The statistics office cut third-quarter growth to –0.2%; exports dropped 1.6%.
 Source: INSEE Informations rapides No 292, 27 Nov 2026; Reuters; Le Monde.
 https://www.lemonde.fr/en/economy/article/2026/11/27/france-enters-recession-after-two-consecutive-quarters-of-gdp-decline_6789838_19.html
 
-### 9. Starvation-cult pastor convicted in Kenya — AFRICA · Justice · OFFICIAL
-Deck: Paul Mackenzie is guilty of manslaughter in 123 deaths.
+### 9. Kenya convicts Shakahola cult leader over 123 deaths — AFRICA · Justice · OFFICIAL
+Deck: A Mombasa court found Paul Mackenzie guilty on 123 manslaughter counts.
 Source: Reuters / AP, Mombasa court, 27 Nov 2026.
 https://www.tbsnews.net/worldbiz/africa/kenyan-starvation-cult-leader-guilty-manslaughter-123-deaths-latest-conviction
 Notes: this is the manslaughter verdict (123 deaths), NOT the 200-year murder
 sentence of 6/7 Nov (191 deaths).
 
-### 10. India's cabinet backs a 50% bigger parliament — SOUTH ASIA · Politics · REPORTED
-Deck: Lok Sabha seats would rise by half, with a 33% quota for women.
+### 10. New Delhi approves a parliament half as big again — SOUTH ASIA · Politics · REPORTED
+Deck: Lok Sabha seats would grow by half, and a third of them are reserved for women.
 Source: The Hindu BusinessLine, 27 Nov 2026.
 https://www.thehindubusinessline.com/news/national/cabinet-clears-fresh-womens-quota-bill-lok-sabha-seats-to-rise-50-across-all-states/article71750509.ece
 Notes: 543 → ~816 seats; state-by-state seat maps were only released 28 Nov
 and are NOT used.
 
-### 11. Malinin skates to a world-record 114.81 — EAST ASIA · Sport · OFFICIAL
-Deck: His short programme breaks Nathan Chen's 113.97 mark at the NHK Trophy.
+### 11. Malinin sets a short-programme world record, 114.81 — EAST ASIA · Sport · OFFICIAL
+Deck: The American topped Nathan Chen's old 113.97 at the NHK Trophy.
 Source: AP, Tokyo, 27 Nov 2026, 17:47 UTC; Reuters.
 https://www.tsn.ca/figure-skating/article/american-figure-skater-malinin-gets-world-record-score-in-short-program-at-nhk-trophy/
 Notes: 27 Nov was the SHORT PROGRAMME record only. Malinin won the event on
 Sat 28 Nov — "wins" is NOT claimed.
 
-### 12. Mexico protests a US tip line on cartels — LATIN AMERICA · Diplomacy · ON RECORD
-Deck: Sheinbaum: lies mean coordination, not subordination.
+### 12. Mexico lodges a formal protest over a US cartel tip line — LATIN AMERICA · Diplomacy · ON RECORD
+Deck: Sheinbaum: the relationship should be coordination, not subordination.
 Source: AP, 27 Nov 2026.
 https://editions.geo.hosted.abcotvs.com/post/mexico-files-formal-complaint-us-dea-tip-line/20091323/
 Notes: formal diplomatic note delivered by Foreign Minister Juan Ramón de la
 Fuente to US Ambassador Ronald Johnson.
 
-### 13. Canada's top court upholds most of Bill 21 — N. AMERICA · Rights · OFFICIAL
-Deck: Quebec's religious-symbol ban for some public staff stands.
+### 13. Quebec's secularism law mostly survives top-court test — N. AMERICA · Rights · OFFICIAL
+Deck: The Supreme Court left most of the religious-symbols ban for public staff in place.
 Source: AP / WSJ, 27 Nov 2026.
 https://www.reflector.com/news/national/canada-s-supreme-court-largely-upholds-a-quebec-ban-on-religious-symbols-for-public-servants/article_f327aa6a-eef0-5be1-9751-98b8f092741f.html
 Notes: 520-page ruling; the face-covering ban does NOT apply to Quebec National
 Assembly members. Vote-split figures are NOT used (sources disagree).
 
-### 14. Tokyo inflation hits 2.9%; Nikkei jumps 2.11% — EAST ASIA · Economy · OFFICIAL
-Deck: Core CPI at a 16-month high keeps a December BOJ hike in view.
+### 14. Tokyo prices rise 2.9% as the Nikkei climbs 2.11% — EAST ASIA · Economy · OFFICIAL
+Deck: Core inflation hit a 16-month high, keeping a December Bank of Japan rise in view.
 Source: Reuters, Tokyo, 27 Nov 2026; Yonhap Infomax.
 https://en.infomaxai.com/news/articleView.html?idxno=150696
 Notes: Tokyo core CPI +2.9% y/y; Nikkei 225 +2.11% to 58,711.11.
 
-### 15. UN warns hunger will deepen in 16 hotspots — WORLD · Hunger · OFFICIAL
-Deck: Famine is plausible in parts of Sudan and South Sudan, FAO and WFP say.
+### 15. Hunger is set to worsen in 16 hotspots, the UN warns — WORLD · Hunger · OFFICIAL
+Deck: The FAO and WFP say famine could reach Sudan and South Sudan.
 Source: UN News / FAO-WFP Hunger Hotspots report, released 27 Nov 2026.
 https://news.un.org/en/story/2026/11/1168893
 Notes: hotspots up from 13 to 16; outlook Dec 2026–May 2027.
 
 ## Briefs (16–50)
 
-16. **Students pick chemist Saičić for president** — EUROPE · Politics · REPORTED —
+16. **Serbia's students name a chemistry professor for president** — EUROPE · Politics · REPORTED —
     AP, 27 Nov 2026. https://www.pbs.org/newshour/world/serbias-student-movement-proposes-a-chemistry-professor-for-presidency-ahead-of-dec-27-ballot
-17. **RSF raids kill 14, rights group says** — AFRICA · War & security · CLAIM —
+17. **Rights group counts 14 dead in RSF raids in Darfur** — AFRICA · War & security · CLAIM —
     Sudan Human Rights Observatory statement, 27 Nov 2026. Figure from one
     rights group only; later reports differ (16). https://anewz.tv/world/world-news/27365/rsf-attacks-kill-at-least-14-in-sudans-darfur-kordofan/news
-18. **Seoul returns six North Koreans adrift** — EAST ASIA · Diplomacy · OFFICIAL —
+18. **Seoul sends home six North Koreans from a drifting boat** — EAST ASIA · Diplomacy · OFFICIAL —
     Reuters, Seoul, 27 Nov 2026. Crossing 23:33 GMT 26 Nov, first reported 27 Nov
     (Korea time). https://krro.com/2026/11/26/south-korea-repatriates-six-north-koreans-rescued-from-drifting-boat/
-19. **Kyiv offers Black Sea ceasefire** — E. EUROPE · Diplomacy · ON RECORD —
+19. **Ukraine floats a Black Sea ceasefire** — E. EUROPE · Diplomacy · ON RECORD —
     Al Jazeera, 27 Nov 2026 (Foreign Minister Andrii Sybiha).
     https://www.aljazeera.com/news/2026/11/27/kyiv-offers-black-sea-ceasefire-as-putin-expands-russias-navy
-20. **Cyber incident shuts UK benefits sites** — EUROPE · Cyber · OFFICIAL —
+20. **UK benefits websites go offline after a cyber incident** — EUROPE · Cyber · OFFICIAL —
     GOV.UK, 27 Nov 2026, 08:11 UTC. https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services
     Notes: on 27 Nov it was a "cyber incident", cause unconfirmed — NOT a
     "confirmed cyberattack" (that confirmation came 29 Nov).
-21. **Kuwait summons Iran envoy over deadly strike** — MIDDLE EAST · Diplomacy · REPORTED —
+21. **Kuwait calls in Iran's envoy after the deadly strike** — MIDDLE EAST · Diplomacy · REPORTED —
     AFP/TBS, 27 Nov 2026. The strike itself was Thu 26 Nov (2 Italian technicians
     killed); the 27 Nov story is the summons + formal protest.
     https://www.tbsnews.net/worldbiz/middle-east/us-disables-ship-gulf-oman-under-iran-blockade-1616186
@@ -146,7 +144,7 @@ Notes: hotspots up from 13 to 16; outlook Dec 2026–May 2027.
 23. **Zelensky: Putin 'can't be a friend'** — E. EUROPE · Diplomacy · ON RECORD —
     Reuters / BBC interview, 27 Nov 2026.
     https://krro.com/2026/11/27/ukraines-zelenskiy-compares-trumps-friendship-with-putin-to-friendship-with-hitler/
-24. **Spain's campaign ends before Sunday's vote** — EUROPE · Elections · REPORTED —
+24. **Spain wraps up campaigning before Sunday's vote** — EUROPE · Elections · REPORTED —
     Europe Says, 27 Nov 2026. Campaign ended 24:00 Fri 27 Nov; vote Sun 29 Nov
     (results NOT claimed). https://www.europesays.com/spain/124118/
 25. **Adobe expects $12.9bn online on Black Friday** — N. AMERICA · Retail · REPORTED —
@@ -161,7 +159,7 @@ Notes: hotspots up from 13 to 16; outlook Dec 2026–May 2027.
 28. **North Melbourne win AFLW three-peat, 44–18** — OCEANIA · Sport · OFFICIAL —
     AFL.com.au, 27 Nov 2026. First three-peat in AFLW history; 12,659 crowd.
     https://www.afl.com.au/news/1645088
-29. **Antonelli fastest in Qatar GP practice** — MIDDLE EAST · Motorsport · OFFICIAL —
+29. **Antonelli tops the times in Qatar practice** — MIDDLE EAST · Motorsport · OFFICIAL —
     Formula1.com, 27 Nov 2026. FP1 1:23.217, FP2 1:23.077. FP3/qualifying were Sat.
     https://www.formula1.com/en/latest/article/fp1-antonelli-leads-russell-in-qatar-as-mercedes-control-opening-practice.3v7t8Oja9vAGkic9TxN7FR
 30. **Gold and silver bounce off 15-month lows** — WORLD · Commodities · REPORTED —
@@ -189,15 +187,17 @@ Notes: hotspots up from 13 to 16; outlook Dec 2026–May 2027.
     LawStreet, 27 Nov 2026 (Supreme Court of India).
     https://lawstreet.co/judiciary/lamp-unlit-board-superseded-sc-sees-prima-facie-contempt
 38. **El Niño floods kill 34 in Ecuador** — LATIN AMERICA · Disasters · REPORTED —
-    Ecuador SNGR Situation Report 111, 27 Nov 2026.
-    https://www.oyenewsgh.com/2026/11/28/el-nino-floods-hit-peru-and-ecuador-as-ecuador-reports-34-deaths/
+    Ecuador SNGR Situation Report 111, published Fri 27 Nov 2026 (34 dead, 23 injured,
+    31,000+ homes damaged; toll rose to 34 after two died in San Vicente, Manabí).
+    Reported Fri 27 Nov by Primicias, Infobae (EFE) and El Comercio; Al Jazeera/AFP.
+    https://theinsightinternational.com/peru-piura-floods-el-nino-ecuador-34-dead-november-27/
 39. **Measles deaths hit historic low, WHO says** — WORLD · Health · OFFICIAL —
     WHO, 27 Nov 2026, 17:00 UTC. 72,000 deaths in 2025, down 91% since 2000.
     https://www.who.int/news/item/27-11-2026-historic-low-in-measles-deaths--but-immunization-gaps-threaten-progress
 40. **WHO updates Ebola guidance as DRC passes 12,000 cases** — AFRICA · Health · OFFICIAL —
     WHO, 27 Nov 2026, 13:57 UTC. Bundibugyo outbreak: >12,000 cases, 5,900 deaths.
     https://www.who.int/news/item/27-11-2026-who-issues-updated-ebola-response-recommendations--calling-for-improved-security-and-accelerated-research
-41. **UN rights chief urges Costa Rica to admit Albanese** — LATIN AMERICA · Rights · REPORTED —
+41. **Rights chief asks Costa Rica to let Albanese in** — LATIN AMERICA · Rights · REPORTED —
     CNN / AFP, 27 Nov 2026.
     https://www.cnn.com/2026/11/27/americas/costa-rica-francesca-albanese-un-palestinians-intl-latam
 42. **Virginia declares emergency after storm** — N. AMERICA · Weather · OFFICIAL —
@@ -214,12 +214,14 @@ Notes: hotspots up from 13 to 16; outlook Dec 2026–May 2027.
 45. **Magnitude 4.0 quake rattles the Aegean** — EUROPE · Disasters · REPORTED —
     EMSC via VolcanoDiscovery, 27 Nov 2026, 02:44 UTC. Initially reported M4.2,
     revised to M4.0. https://www.volcanodiscovery.com/earthquakes/quake-info/23678159/mag4quake-Nov-27-2026-Southern-Aegean-Greece.html
-46. **Uganda to pull troops out of Lubero** — AFRICA · Defence · REPORTED —
+46. **Uganda to withdraw its troops from Lubero** — AFRICA · Defence · REPORTED —
     Daily Express Uganda, 27 Nov 2026. https://dailyexpress.co.ug/2026/11/27/updf-withdraw-lubero-operation-shujja-muhoozi/
 47. **Hunter trains back to normal** — OCEANIA · Transport · OFFICIAL —
     Transport for NSW, 27 Nov 2026. https://www.transport.nsw.gov.au/node/32936
 48. **Chad takes over Central African bloc chair** — AFRICA · Politics · REPORTED —
-    QNC News, 27 Nov 2026. https://qncnews.com/2026/11/28/chad-president-deby-takes-over-eccas-chair-as-malabo-summit-adopts-vision-2050-and-five-year-plan/
+    QNC News, 27 Nov 2026; confirmed Fri 27 Nov 2026 by Benin Web TV ("officially took
+    over ... on Friday, November 27, 2026") and Pune Media, citing the Presidency of Chad.
+    https://beninwebtv.bj/en/ceeac-mahamat-idriss-deby-assumes-presidency-amid-tensions-in-central-africa/
 49. **Magnitude 5.1 quake off Solomon Islands** — OCEANIA · Disasters · REPORTED —
     USGS via VolcanoDiscovery, 27 Nov 2026, 00:07 UTC.
     https://www.volcanodiscovery.com/earthquakes/quake-info/23677787/mag5quake-Nov-27-2026-Solomon-Islands.html
