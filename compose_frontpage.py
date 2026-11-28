@@ -272,7 +272,7 @@ DAY_NUMBERS = [
 ]
 
 DATE_CHECK = (
-    "Left out, from an earlier day: SAP 10,000 job cuts — first reported Thu 26 Nov · "
+    "Set aside — reported on an earlier day: SAP 10,000 job cuts — first reported Thu 26 Nov · "
     "Niger attack, 13 killed — Thu 26 Nov · Kuwait drone deaths — Thu 26 Nov · "
     "EU budget summit failure — Thu 26 Nov · US storm outages — Thu 26 Nov · "
     "UK budget — Thu 26 Nov · Europa League — Thu 26 Nov.   "
@@ -691,11 +691,13 @@ def paint_field_grid(d, fields):
     d.text((8, y0 + 10), "BY FIELD", font=sans_b(9), fill=NAVY)
     x0, avail = 86, PAGE_W - 8 - 86
     cell = avail / 12
+    # Display-only shortenings: one label ran 2 px from its neighbour.
+    DISPLAY_FIELD = {"War & security": "War & sec."}
     for row in range(2):
         yy = y0 + row * 16
         for i in range(12):
             name, cnt = items[row * 12 + i]
-            d.text((x0 + i * cell + 2, yy + 3), f"{name} {cnt}", font=sans(9), fill=INK)
+            d.text((x0 + i * cell + 2, yy + 3), f"{DISPLAY_FIELD.get(name, name)} {cnt}", font=sans(9), fill=INK)
         if row == 0:
             d.line([(8, yy + 15), (PAGE_W - 8, yy + 15)], fill=(210, 200, 180), width=1)
 
@@ -798,7 +800,7 @@ def paint_date_check(d):
     d.text((13, y0 + 6), "DATE CHECK", font=sans_b(9), fill=(255, 255, 255))
     lines = clamp_text(d, DATE_CHECK, sans(8), PAGE_W - 8 - 100, 2)
     for i, ln in enumerate(lines):
-        d.text((98, y0 + 1 + i * 9), ln, font=sans(8), fill=INK)
+        d.text((98, y0 + i * 8), ln, font=sans(8), fill=INK)
 
 
 def paint_footer(d):
@@ -819,9 +821,9 @@ def paint_footer(d):
         d.text((x, y0), txt, font=f, fill=col)
         x += d.textlength(txt, font=f)
     d.text((8, y0 + 11),
-           "Sources (27 Nov reports): Reuters, AP, AFP, BBC, Al Jazeera, FAO/WFP, WHO, "
-           "INSEE, GOV.UK, USGS. All 50 stories: Fri 27 Nov 2026, UTC. "
-           "Drawn scenes, not photos.",
+           "Drawn from reporting on 27 Nov: Reuters, AP, AFP, BBC, Al Jazeera, FAO/WFP, WHO, "
+           "INSEE, GOV.UK, USGS. All 50 stories date to Fri 27 Nov 2026, UTC. "
+           "All scenes drawn, no photos.",
            font=sans(8), fill=MUTED)
 
 

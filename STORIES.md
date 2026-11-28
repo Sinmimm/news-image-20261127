@@ -193,8 +193,11 @@ Notes: hotspots up from 13 to 16; outlook Dec 2026–May 2027.
 38. **El Niño floods kill 34 in Ecuador** — LATIN AMERICA · Disasters · REPORTED —
     Ecuador SNGR Situation Report 111, published Fri 27 Nov 2026 (34 dead, 23 injured,
     31,000+ homes damaged; toll rose to 34 after two died in San Vicente, Manabí).
-    Reported Fri 27 Nov by Primicias, Infobae (EFE) and El Comercio; Al Jazeera/AFP.
+    Reported Fri 27 Nov: EFE wire, Guayaquil 27 Nov (34 dead, 126,935 affected);
+    La Portada EC, Fri 27 Nov 15:31 ECT (34 dead, ~47,000 damnificados); Oye News,
+    citing SNGR SitRep 111, Nov 27 + Al Jazeera/AFP (~47,000 lost homes/livelihoods).
     https://theinsightinternational.com/peru-piura-floods-el-nino-ecuador-34-dead-november-27/
+    https://www.laportadaec.com/resumen/2026-11-27/tarde#tema-1
 39. **Measles deaths hit historic low, WHO says** — WORLD · Health · OFFICIAL —
     WHO, 27 Nov 2026, 17:00 UTC. 72,000 deaths in 2025, down 91% since 2000.
     https://www.who.int/news/item/27-11-2026-historic-low-in-measles-deaths--but-immunization-gaps-threaten-progress
