@@ -1,0 +1,8 @@
+# coordinator files (never commit)
+research/
+resume-status.md
+sub-*.json
+top1.webp
+top2.webp
+top3.webp
+top3-analysis.md
